@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--bootstrap-->
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <!--css-->
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body style="background-color: #f6f8ff;">
+    
+ 
+<div class="container mt-5 pt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="img/56f58c5bbae6320e1aa5d36445fd722b.jpg" class="w-75">
+        </div>
+
+        <div class="col-md-6">
+            <h2>Welcome</h2>
+
+            <h6 class="text-muted mt-2 mb-4">Go ahead and sign up, let everyone<br>know how awesome you are!</h6>
+
+            <h5 id="result"></h5>
+
+            <form action="success.html" method="post" onsubmit="return validateData()">
+
+                <input id="user" type="text" placeholder="User Name" name="user" class="form-control p-4 mb-4">
+
+                <input id="mail" type="text" placeholder="Email" name="email" class="form-control p-4 mb-4">
+
+                <input id="pass" type="password" placeholder="Password" name="pass" class="form-control p-4 mb-4">
+
+                <input id="confirm" type="password" placeholder="Confirm Password" name="confirm" class="form-control p-4 mb-4">
+
+                <input type="submit" value="Create New Account" class="btn btn-primary w-100">
+
+            </form>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--jquery js-->
+<script src="JS/jquery.slim.min.js"></script>
+<!--popper js-->
+<script src="JS/popper.min.js"></script>
+<!--bootstrap js-->
+<script src="JS/bootstrap.min.js"></script>
+<!--main js-->
+<script src="JS/main.js"></script>
+</body>
+</html>
